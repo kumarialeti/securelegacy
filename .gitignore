@@ -1,0 +1,33 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Encrypted Vault Storage & Test Artifacts
+vault_storage/
+backend/vault_storage/
+test_vault_storage/
+backend/tests/test_vault_storage/
+*.db
+*.sqlite3
+*.enc
+
+# Logs
+*.log
